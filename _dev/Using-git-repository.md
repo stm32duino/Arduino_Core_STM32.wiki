@@ -55,6 +55,11 @@ For this example: `2.8.1`:
 
   `git clone https://github.com/stm32duino/Arduino_Core_STM32.git 2.8.1`
 
+Since ArduinoCore-API has been deployed, the repository contains a git submodule.
+To properly init and update the repository with the submodule do:
+
+  `git submodule update --init`
+
 > [!TIP]
 > Of course you can use a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) of the [Arduino_Core_STM32] to be able to contribute and easily create [Pull Requests](https://help.github.com/articles/about-pull-requests/)
 
