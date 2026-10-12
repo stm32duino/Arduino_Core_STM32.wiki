@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/cmake/Setup/).
+
 # Requirements
 
 ## CMake

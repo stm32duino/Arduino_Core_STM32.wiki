@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/Getting-Started_V1/).
+
 > [!WARNING]
 > This page is dedicated to Legacy Arduino IDE (1.8.X) usage.
 > Legacy Arduino IDE (1.8.X) can be used only with core version prio to 2.8.0.

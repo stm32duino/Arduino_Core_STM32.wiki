@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/cmake/cubeIDE/).
+
 CMake projects may be integrated in various IDEs.
 
 Some IDEs sport a CMake plug-in, notably VScode.

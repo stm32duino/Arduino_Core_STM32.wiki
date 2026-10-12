@@ -1,4 +1,6 @@
 
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/libraries/).
+
 
 Libraries using basic features like Serial, SPI, I2C,... should be fully compatible with [STM32] core. Pin updates could be required in the sketch.
 

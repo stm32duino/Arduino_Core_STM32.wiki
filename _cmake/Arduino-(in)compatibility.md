@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/cmake/Arduino-%28in%29compatibility/).
+
 # Deviations to the behavior of Arduino IDE
 
 While the CMake toolsuite aims at replicating the behavior of Arduino IDE, there may be some deviations, by design or accident.

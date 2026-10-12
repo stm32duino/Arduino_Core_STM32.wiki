@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/development/debug/How-to-debug/).
+
 # How to debug
 
 Below, some ways to debug:

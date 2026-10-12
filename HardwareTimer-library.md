@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/HardwareTimer-library/).
+
 # HardwareTimer
 <!-- vscode-markdown-toc -->
   1. [Introduction](#Introduction)

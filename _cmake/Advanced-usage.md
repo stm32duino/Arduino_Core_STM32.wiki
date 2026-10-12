@@ -1,4 +1,6 @@
 
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/cmake/Advanced-usage/).
+
 This page will discuss how to customize your project beyond the functions provided with Arduino_Core_STM32, using some standard CMake features.
 Hence, knowledge of both CMake and the STM32 CMake framework is assumed.
 Regarding the latter, an [`insight()`](./Functions-reference#insights) can be useful, namely LOGIC_STRUCTURE.

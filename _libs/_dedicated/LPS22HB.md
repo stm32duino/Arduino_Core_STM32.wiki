@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/libraries/dedicated/LPS22HB/).
+
 # LPS22HB
 
 Arduino library to support the LPS22HB 260-1260 hPa absolute digital output barometer.

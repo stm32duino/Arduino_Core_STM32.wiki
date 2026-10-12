@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/libraries/STM32duinoBLE/).
+
  * [with STEVAL_MKSBOX1V1](#stm32duinoble-with-steval_mksbox1v1)
  * [with X-NUCLEO-BNRG2A1](#stm32duinoble-with-x-nucleo-bnrg2a1)
 

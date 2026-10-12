@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/libraries/LoRa/).
+
 ## LoRa
 
 ### [RAK811 LoRa Tracker](https://www.rakwireless.com/en/)

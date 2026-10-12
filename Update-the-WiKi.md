@@ -1,3 +1,5 @@
+> **New documentation:** [View the documentation workflow](https://stm32duino.github.io/latest/development/Documentation-workflow/).
+
 This [WiKi] can't be edited publicly due to spam, advertising,...
 
 # To contribute:

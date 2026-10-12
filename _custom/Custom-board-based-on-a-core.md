@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/customization/Custom-board-based-on-a-core/).
+
 # Custom board based on a core
 
 Arduino offers the possibility to create a custom board support based on an other core:

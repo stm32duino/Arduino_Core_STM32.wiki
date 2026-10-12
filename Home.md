@@ -1,3 +1,5 @@
+> **New documentation:** [Browse the updated documentation](https://stm32duino.github.io/).
+
 [[/img/stm32duino.png|alt="stm32duino"]]
 # Welcome to the **stm32duino** wiki!
 

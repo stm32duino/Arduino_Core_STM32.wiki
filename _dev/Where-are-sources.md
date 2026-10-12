@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/development/Where-are-sources/).
+
 ## STM32 core sources files location
 
 The install directory of Arduino IDE can be found here:

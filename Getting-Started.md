@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/Getting-Started/).
+
 > [!WARNING]
 > Since core release 2.8.0, only Arduino IDE 2 is supported.
 > To use Legacy IDE (1.8.X), see the [[Getting Started_V1]]

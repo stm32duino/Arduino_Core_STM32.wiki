@@ -1,4 +1,6 @@
 
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/STM32MP1/).
+
 # Discovery kit with STM32MP157x MPU Series
 
 Since core version greater than 1.7.0, the following boards are supported :

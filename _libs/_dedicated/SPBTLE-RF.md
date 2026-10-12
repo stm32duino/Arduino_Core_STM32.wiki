@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/libraries/dedicated/SPBTLE-RF/).
+
 # SPBTLE-RF
 
 Arduino library to support the Bluetooth (V4.1 compliant) SPBTLE-RF module.

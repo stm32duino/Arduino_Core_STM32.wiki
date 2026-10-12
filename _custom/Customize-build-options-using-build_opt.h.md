@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/customization/Customize-build-options-using-build_opt.h/).
+
 ## How to customize build options
 Since the core version [1.1.1](../releases/tag/1.1.1), it is possible to customize some core definitions or compiler options by adding a file named "`build_opt.h`" in the sketch directory. 
 

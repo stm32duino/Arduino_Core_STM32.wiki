@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/development/Add-a-new-variant/overview/).
+
 # What is a variant?
 
 It is described by Arduino [here](https://arduino.github.io/arduino-cli/latest/platform-specification/#core-variants)

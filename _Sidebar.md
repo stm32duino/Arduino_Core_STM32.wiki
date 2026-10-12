@@ -1,3 +1,7 @@
+> **Documentation moved**
+> The documentation has migrated to [stm32duino.github.io](https://stm32duino.github.io) and this wiki is no longer updated. The wiki will be disabled soon.
+> Please contribute in the relevant repository that publishes its documentation through GitHub Pages (`gh-pages`).
+
 [[Home]]
 
 * [[Getting Started]]

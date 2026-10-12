@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/FAQ/).
+
 ### When using "Mass Storage" upload method, following error is displayed:
 `NODE_xxxxxx not found. Please ensure the device is correctly connected.`
 

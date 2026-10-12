@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/libraries/dedicated/LSM6DSL/).
+
 # LSM6DSL
 
 Arduino library to support the LSM6DSL 3D accelerometer and 3D gyroscope.

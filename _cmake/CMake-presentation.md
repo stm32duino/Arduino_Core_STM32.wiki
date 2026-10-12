@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated CMake guide](https://stm32duino.github.io/latest/cmake/STM32duino-CMake-Build-System/).
+
 Welcome to the CMake port of Arduino_Core_STM32!
 
 --------------------------

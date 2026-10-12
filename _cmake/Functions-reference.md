@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/cmake/Functions-reference/).
+
 # Functions reference
 
 This document lists all the functions defined in the [`/cmake`](../blob/main/cmake) folder in this project.

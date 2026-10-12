@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/libraries/dedicated/LIS3MDL/).
+
 # LIS3MDL
 
 Arduino library to support the LIS3MDL high-performance 3-axis magnetometer.

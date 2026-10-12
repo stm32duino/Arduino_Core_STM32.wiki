@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/cmake/Quickstart-guide/).
+
 The goal of this page is to provide instructions to get a simple sketch to compile using CMake.
 Be sure to read [[Setup]] through first!
 

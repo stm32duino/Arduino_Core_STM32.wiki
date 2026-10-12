@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/customization/Custom-definitions/).
+
 # Custom definitions
 
 Several definitions can be redefined by the end user by different ways:

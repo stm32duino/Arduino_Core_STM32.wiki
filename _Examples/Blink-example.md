@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/examples/Blink-example/).
+
 ## Blink example on [Nucleo L476RG](http://www.st.com/en/evaluation-tools/nucleo-l476rg.html)
 
 1. If not already done, [[Getting-Started#Install-Arduino.cc-IDE]]

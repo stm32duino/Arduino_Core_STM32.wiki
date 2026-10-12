@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/libraries/dedicated/STM32Ethernet/).
+
 # STM32Ethernet library
 
 The STM32Ethernet library allows an STM32 board to connect to the internet.  

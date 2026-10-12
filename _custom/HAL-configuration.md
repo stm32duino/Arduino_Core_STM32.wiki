@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/customization/HAL-configuration/).
+
 # HAL configuration
 
 Since core version greater than **1.5.0**, a default STM32 HAL configuration is provided per STM32 series.

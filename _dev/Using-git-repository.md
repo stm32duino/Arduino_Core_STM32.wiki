@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/development/Using-git-repository/).
+
 To use the [Arduino_Core_STM32] git repository instead of the packaged version, follow those steps:
 
 ## 1. Install the STM32 Core packages

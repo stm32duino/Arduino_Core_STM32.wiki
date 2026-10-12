@@ -1,3 +1,5 @@
+> **New documentation:** [View the migrated page](https://stm32duino.github.io/latest/cmake/Introduction-to-CMake/).
+
 # Trivia
 
 [CMake](https://cmake.org/) is a meta build system: it generates configuration files for an actual build system to use.
